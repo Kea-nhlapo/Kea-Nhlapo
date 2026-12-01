@@ -33,12 +33,12 @@
 <br>
 
 <!-- recent_repos starts -->
+- [granite-field](https://github.com/Kea-nhlapo/granite-field) <sub>2026-12-01</sub>
 - [civiclens-ai](https://github.com/Kea-nhlapo/civiclens-ai) <sub>2026-11-26</sub>
 - [thinta](https://github.com/Kea-nhlapo/thinta) <sub>2026-11-23</sub><br><sub>Thinta + Fika: an agent team that makes maths graphs accessible to blind and Deaf learners (SA Educate)</sub>
 - [Kea-nhlapo.github.io](https://github.com/Kea-nhlapo/Kea-nhlapo.github.io) <sub>2026-11-12</sub>
 - [learnbridge-asl](https://github.com/Kea-nhlapo/learnbridge-asl) <sub>2026-11-11</sub><br><sub>LearnBridge: accessible learning prototype with transcripts and experimental ASL signing</sub>
 - [tamp-ice-backend-mvp](https://github.com/Kea-nhlapo/tamp-ice-backend-mvp) <sub>2026-11-04</sub>
-- [granite-field](https://github.com/Kea-nhlapo/granite-field) <sub>2026-11-04</sub>
 <!-- recent_repos ends -->
 
 </details>
