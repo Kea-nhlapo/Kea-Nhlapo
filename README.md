@@ -33,7 +33,7 @@
 <br>
 
 <!-- recent_repos starts -->
-- [Kea-nhlapo.github.io](https://github.com/Kea-nhlapo/Kea-nhlapo.github.io) <sub>2026-12-10</sub>
+- [Kea-nhlapo.github.io](https://github.com/Kea-nhlapo/Kea-nhlapo.github.io) <sub>2026-12-11</sub>
 - [civiclens-ai](https://github.com/Kea-nhlapo/civiclens-ai) <sub>2026-12-03</sub>
 - [granite-field](https://github.com/Kea-nhlapo/granite-field) <sub>2026-12-01</sub>
 - [thinta](https://github.com/Kea-nhlapo/thinta) <sub>2026-11-23</sub><br><sub>Thinta + Fika: an agent team that makes maths graphs accessible to blind and Deaf learners (SA Educate)</sub>
